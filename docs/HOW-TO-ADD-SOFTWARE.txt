@@ -1,0 +1,103 @@
+VerbumTools - How to Add New Software
+=====================================
+
+This website is 100% static HTML and CSS. No Node.js, JavaScript,
+or build step is needed to update it.
+
+Follow these 6 steps to add a new program to the site:
+
+
+STEP 1: ADD THE DOWNLOAD FILES
+------------------------------
+Create a new subfolder inside "downloads/" using lowercase letters
+and hyphens (no spaces). Example:
+
+  downloads/my-new-app/
+
+Copy your .zip, .jar, .sit, .hqx, or other archive files into that
+folder. For example:
+
+  downloads/my-new-app/MyNewApp-SRC.zip
+  downloads/my-new-app/MyNewApp-Mac.zip
+
+
+STEP 2: ADD THE APP ICON
+------------------------
+Save a square icon image (JPEG or PNG, around 128x128 to 512x512)
+inside the "images/" folder. Example:
+
+  images/icon-my-new-app.jpg
+
+
+STEP 3: ADD AN OPTIONAL SCREENSHOT (ONE PER APP)
+------------------------------------------------
+If you have a screenshot, save it inside the "screenshots/" folder.
+Baseline JPEG or PNG around 640px-800px wide works best on both
+old and modern monitors. Example:
+
+  screenshots/my-new-app.png
+
+
+STEP 4: CREATE THE SOFTWARE DETAIL PAGE
+---------------------------------------
+1. Duplicate "douay-rheims-html.html" (in the root folder).
+2. Rename the copy to match your app, for example:
+
+     my-new-app.html
+
+3. Open "my-new-app.html" in any text editor and update:
+   - The <title> and <meta name="description"> tags at the top
+   - The icon path:    images/icon-my-new-app.jpg
+   - The app heading, platform line, and description paragraph
+   - Each row inside the Downloads table (filename, type,
+     description, and href="downloads/my-new-app/YOUR-FILE.zip")
+   - The small note beneath Downloads:
+     downloads/my-new-app/
+   - If you added a screenshot, replace the <div class="screenshot-box">
+     inside the Screenshot panel with:
+
+     <img class="screenshot-img" src="screenshots/my-new-app.png" alt="My New App screenshot" />
+
+
+STEP 5: LIST IT ON software.html
+--------------------------------
+Open "software.html" in a text editor. Near the bottom of the
+<table class="software-list-table"> there is a commented-out
+template row. Copy and paste it right above the comment, then fill
+in your app's page name, icon, title, platform, file count, and
+short description:
+
+  <tr class="row-sep">
+    <td class="software-list-icon">
+      <a href="my-new-app.html">
+        <img src="images/icon-my-new-app.jpg" alt="My New App icon" />
+      </a>
+    </td>
+    <td class="software-list-info">
+      <div class="software-list-title"><a href="my-new-app.html">My New App</a></div>
+      <div class="meta-text">Platform &middot; Open Source &middot; 2 files</div>
+      <p style="margin-bottom: 0;">
+        Short description of your new Catholic software.
+      </p>
+    </td>
+    <td class="software-list-action">
+      <a href="my-new-app.html" class="btn btn-small">View &amp; Download</a>
+    </td>
+  </tr>
+
+
+STEP 6: (OPTIONAL) FEATURE IT ON index.html
+-------------------------------------------
+To show the app on the homepage as well, open "index.html" and add
+a new <td> cell with an <div class="app-card"> block inside the
+<table class="app-grid"> table (start a new <tr> every two apps so
+the grid stays balanced).
+
+
+KEEPING IT 2008-BROWSER COMPATIBLE
+----------------------------------
+- Stick to simple HTML tables, <div>, <p>, <a>, and <img> tags.
+- Use relative paths (no leading "/" before css/, images/, or downloads/).
+- Avoid spaces in filenames and folder names.
+- Save images as standard baseline JPEG or PNG files.
+- Always test by double-clicking index.html directly in your browser.

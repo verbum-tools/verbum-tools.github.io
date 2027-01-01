@@ -1,0 +1,6 @@
+{
+  "name": "VerbumTools",
+  "description": "Open-source Catholic software built to bring the ancient truths of the Catholic religion to vintage and antiquated computer systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

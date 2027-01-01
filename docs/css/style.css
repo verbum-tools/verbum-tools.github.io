@@ -1,0 +1,691 @@
+/*
+ * VerbumTools Stylesheet
+ * Simple, refined Y2K aesthetic with clean modern spacing.
+ * Pure CSS 2.1 — works in 2008-era browsers (IE 6/7/8, Firefox 2/3,
+ * Safari 3/4, Opera 9) and modern desktop/mobile browsers alike.
+ * No JavaScript or build tools required.
+ */
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #D9E2EC;
+  color: #1D2630;
+  font-family: Verdana, "Lucida Grande", Tahoma, Arial, sans-serif;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+img {
+  border: 0;
+  vertical-align: middle;
+}
+
+a {
+  color: #1F4E79;
+  text-decoration: underline;
+}
+
+a:visited {
+  color: #365C82;
+}
+
+a:hover, a:focus {
+  color: #0F2D49;
+  text-decoration: none;
+}
+
+a:focus {
+  outline: 1px dotted #1F4E79;
+}
+
+h1, h2, h3 {
+  font-family: "Trebuchet MS", Verdana, "Lucida Grande", Arial, sans-serif;
+  margin: 0;
+  color: #162B40;
+}
+
+p {
+  margin: 0 0 12px 0;
+}
+
+code {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 12px;
+  background-color: #F2F6FA;
+  border: 1px solid #D3DDE8;
+  padding: 1px 4px;
+  color: #162B40;
+}
+
+/* Main Centered Window Frame */
+.wrapper {
+  width: 94%;
+  max-width: 800px;
+  margin: 26px auto 32px auto;
+  background-color: #FFFFFF;
+  border: 1px solid #8296AB;
+}
+
+/* Classic Y2K Steel-Blue Title Banner */
+.banner {
+  background-color: #1F4E79;
+  border-top: 1px solid #4F81B2;
+  border-bottom: 1px solid #143452;
+  padding: 16px 22px;
+}
+
+.banner-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.banner-table td {
+  vertical-align: middle;
+}
+
+.site-title {
+  font-family: "Trebuchet MS", Verdana, Arial, sans-serif;
+  font-size: 25px;
+  font-weight: bold;
+  letter-spacing: 0.4px;
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+.site-title:visited {
+  color: #FFFFFF;
+}
+
+.site-title:hover {
+  color: #E3EEF8;
+  text-decoration: none;
+}
+
+.banner-emblem {
+  text-align: right;
+  width: 44px;
+}
+
+.banner-emblem img {
+  display: inline-block;
+  width: 34px;
+  height: 34px;
+  background-color: #FFFFFF;
+  padding: 2px;
+  border: 1px solid #143452;
+}
+
+/* Classic Folder-Tab Navigation Bar */
+.navbar {
+  background-color: #EBF1F6;
+  border-bottom: 1px solid #B7C6D6;
+  padding: 6px 22px 0 22px;
+}
+
+.nav-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.nav-links {
+  text-align: left;
+  vertical-align: bottom;
+  white-space: nowrap;
+}
+
+.nav-right {
+  text-align: right;
+  vertical-align: middle;
+  padding-bottom: 6px;
+  white-space: nowrap;
+  font-size: 12px;
+}
+
+.nav-tab {
+  display: inline-block;
+  padding: 6px 14px;
+  margin-right: 4px;
+  font-size: 12px;
+  font-weight: bold;
+  color: #2A435B;
+  text-decoration: none;
+  border-top: 1px solid transparent;
+  border-left: 1px solid transparent;
+  border-right: 1px solid transparent;
+}
+
+.nav-tab:visited {
+  color: #2A435B;
+}
+
+.nav-tab:hover {
+  background-color: #F6F9FC;
+  color: #162B40;
+  border-top: 1px solid #C6D3E1;
+  border-left: 1px solid #C6D3E1;
+  border-right: 1px solid #C6D3E1;
+  text-decoration: none;
+}
+
+.nav-tab.active {
+  background-color: #FFFFFF;
+  color: #1F4E79;
+  border-top: 2px solid #1F4E79;
+  border-left: 1px solid #B7C6D6;
+  border-right: 1px solid #B7C6D6;
+  padding-bottom: 7px;
+  margin-bottom: -1px;
+}
+
+/* Main Content Area */
+.content {
+  padding: 24px 22px 18px 22px;
+}
+
+.page-heading {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.page-intro {
+  font-size: 13px;
+  color: #4A5A6A;
+  margin-bottom: 18px;
+}
+
+/* Simple Y2K Content Panel */
+.panel {
+  border: 1px solid #B7C6D6;
+  background-color: #FFFFFF;
+  margin-bottom: 20px;
+}
+
+.panel-header {
+  background-color: #EBF1F6;
+  border-top: 1px solid #FFFFFF;
+  border-bottom: 1px solid #C8D4E1;
+  padding: 7px 14px;
+  font-family: "Trebuchet MS", Verdana, Arial, sans-serif;
+  font-size: 13px;
+  font-weight: bold;
+  color: #1F4E79;
+}
+
+.panel-body {
+  padding: 16px 16px;
+}
+
+/* Tactile Y2K-Modern Buttons */
+.btn,
+.btn-light {
+  display: inline-block;
+  padding: 6px 14px;
+  font-family: Verdana, Arial, sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.btn {
+  background-color: #1F4E79;
+  color: #FFFFFF;
+  border-top: 1px solid #4E7EAB;
+  border-left: 1px solid #4E7EAB;
+  border-right: 1px solid #12304B;
+  border-bottom: 1px solid #12304B;
+}
+
+.btn:visited {
+  color: #FFFFFF;
+}
+
+.btn:hover {
+  background-color: #173D61;
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+.btn-light {
+  background-color: #F3F6FA;
+  color: #1F4E79;
+  border-top: 1px solid #FFFFFF;
+  border-left: 1px solid #D3DDE8;
+  border-right: 1px solid #8FA3B8;
+  border-bottom: 1px solid #8FA3B8;
+}
+
+.btn-light:visited {
+  color: #1F4E79;
+}
+
+.btn-light:hover {
+  background-color: #E6EEF5;
+  color: #0F2D49;
+  text-decoration: none;
+}
+
+.btn-small {
+  padding: 4px 10px;
+  font-size: 11px;
+}
+
+/* Homepage Hero */
+.hero-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.hero-left {
+  width: 52%;
+  vertical-align: middle;
+  padding-right: 20px;
+}
+
+.hero-right {
+  width: 48%;
+  vertical-align: middle;
+}
+
+.hero-title {
+  font-size: 24px;
+  line-height: 1.25;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #162B40;
+}
+
+.mission-quote {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 15px;
+  font-style: italic;
+  line-height: 1.55;
+  color: #1F4E79;
+  background-color: #F4F7FA;
+  border: 1px solid #D3DDE8;
+  padding: 10px 14px;
+  margin-bottom: 14px;
+}
+
+.hero-img-frame {
+  border: 1px solid #9FB0C3;
+  background-color: #F4F7FA;
+  padding: 4px;
+}
+
+.hero-img-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Software Icon Grid / Rows */
+.app-grid {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.app-grid td {
+  width: 50%;
+  vertical-align: top;
+  padding: 6px;
+}
+
+.app-card {
+  border: 1px solid #D3DDE8;
+  background-color: #FAFBFD;
+  padding: 14px;
+}
+
+.app-card-inner {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.app-card-icon {
+  width: 78px;
+  vertical-align: top;
+  padding-right: 12px;
+}
+
+.app-card-icon img {
+  display: block;
+  width: 72px;
+  height: 72px;
+  border: 1px solid #D3DDE8;
+  background-color: #FFFFFF;
+}
+
+.app-card-body {
+  vertical-align: top;
+}
+
+.app-card-title {
+  font-size: 15px;
+  font-weight: bold;
+  margin-bottom: 2px;
+}
+
+.app-card-meta {
+  font-size: 11px;
+  color: #546678;
+  margin-bottom: 6px;
+}
+
+.app-card-desc {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #2B3744;
+  margin-bottom: 10px;
+}
+
+/* Software List Rows (software.html) */
+.software-list-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.software-list-table tr.row-sep td {
+  border-top: 1px solid #D9E2EC;
+}
+
+.software-list-icon {
+  width: 106px;
+  padding: 16px 16px 16px 0;
+  vertical-align: middle;
+  text-align: center;
+}
+
+.software-list-icon img {
+  display: block;
+  width: 88px;
+  height: 88px;
+  margin: 0 auto;
+  border: 1px solid #D3DDE8;
+  background-color: #FFFFFF;
+}
+
+.software-list-info {
+  padding: 16px 12px 16px 0;
+  vertical-align: middle;
+}
+
+.software-list-title {
+  font-size: 17px;
+  font-weight: bold;
+  margin-bottom: 2px;
+}
+
+.software-list-action {
+  width: 145px;
+  padding: 16px 0;
+  vertical-align: middle;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.meta-text {
+  font-size: 11px;
+  color: #546678;
+  margin-bottom: 6px;
+}
+
+/* App Detail Header */
+.back-link {
+  font-size: 12px;
+  margin-bottom: 14px;
+}
+
+.detail-top {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 18px;
+}
+
+.detail-top-icon {
+  width: 120px;
+  vertical-align: top;
+  padding-right: 18px;
+}
+
+.detail-top-icon img {
+  display: block;
+  width: 104px;
+  height: 104px;
+  border: 1px solid #B7C6D6;
+  background-color: #FFFFFF;
+  padding: 4px;
+}
+
+.detail-top-body {
+  vertical-align: middle;
+}
+
+.detail-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+/* Downloads Table */
+.dl-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.dl-table th {
+  background-color: #F2F6FA;
+  border-bottom: 1px solid #C8D4E1;
+  padding: 8px 10px;
+  text-align: left;
+  color: #2B3E52;
+  font-size: 11px;
+}
+
+.dl-table td {
+  padding: 10px;
+  border-bottom: 1px solid #E3E9F0;
+  vertical-align: middle;
+}
+
+.dl-table tr.alt td {
+  background-color: #FAFBFD;
+}
+
+.dl-table tr.last td {
+  border-bottom: 0;
+}
+
+.dl-file {
+  font-family: "Courier New", Courier, monospace;
+  font-weight: bold;
+  color: #1F4E79;
+}
+
+.dl-action {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.small-note {
+  font-size: 11px;
+  color: #546678;
+  margin-top: 10px;
+  margin-bottom: 0;
+}
+
+/* Screenshot Box */
+.screenshot-box {
+  border: 1px dashed #9FB0C3;
+  background-color: #FAFBFD;
+  padding: 26px 18px;
+  text-align: center;
+  font-size: 12px;
+  color: #4A5A6A;
+}
+
+.screenshot-img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border: 1px solid #9FB0C3;
+}
+
+/* Links Bar */
+.links-row {
+  text-align: center;
+  font-size: 12px;
+  padding: 4px 0;
+}
+
+.links-sep {
+  color: #9FB0C3;
+  padding: 0 8px;
+}
+
+/* About Split */
+.about-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.about-left {
+  width: 65%;
+  vertical-align: top;
+  padding-right: 20px;
+}
+
+.about-right {
+  width: 35%;
+  vertical-align: top;
+}
+
+.profile-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.profile-list li {
+  padding: 7px 0;
+  border-bottom: 1px solid #E3E9F0;
+  font-size: 12px;
+}
+
+.profile-list li.last {
+  border-bottom: 0;
+}
+
+/* Embedded Contact Form */
+.form-iframe {
+  display: block;
+  width: 100%;
+  height: 700px;
+  border: 1px solid #D3DDE8;
+  background-color: #FFFFFF;
+}
+
+/* Footer */
+.footer {
+  background-color: #EBF1F6;
+  border-top: 1px solid #B7C6D6;
+  padding: 12px 22px;
+  font-size: 11px;
+  color: #4A5A6A;
+}
+
+.footer-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.footer-left {
+  text-align: left;
+  vertical-align: middle;
+}
+
+.footer-right {
+  text-align: right;
+  vertical-align: middle;
+}
+
+.footer-right a {
+  margin-left: 10px;
+}
+
+/* Gentle mobile stacking (safely ignored by 2008 browsers) */
+@media only screen and (max-width: 640px) {
+  .wrapper {
+    width: 100%;
+    margin: 0;
+    border-left: 0;
+    border-right: 0;
+    border-top: 0;
+  }
+
+  .banner, .navbar, .content, .footer {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .hero-table, .hero-table tbody, .hero-table tr, .hero-table td,
+  .app-grid, .app-grid tbody, .app-grid tr, .app-grid td,
+  .about-table, .about-table tbody, .about-table tr, .about-table td,
+  .software-list-table, .software-list-table tbody, .software-list-table tr, .software-list-table td,
+  .detail-top, .detail-top tbody, .detail-top tr, .detail-top td,
+  .footer-table, .footer-table tbody, .footer-table tr, .footer-table td {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: left;
+  }
+
+  .hero-left {
+    padding-right: 0;
+    padding-bottom: 14px;
+  }
+
+  .about-left {
+    padding-right: 0;
+    padding-bottom: 14px;
+  }
+
+  .app-grid td {
+    padding: 0 0 12px 0;
+  }
+
+  .software-list-icon {
+    text-align: left;
+    padding-bottom: 8px;
+  }
+
+  .software-list-icon img {
+    margin: 0;
+  }
+
+  .software-list-action {
+    padding-top: 0;
+    padding-bottom: 14px;
+  }
+
+  .detail-top-icon {
+    padding-bottom: 12px;
+  }
+
+  .nav-right {
+    display: none;
+  }
+
+  .footer-right {
+    padding-top: 6px;
+  }
+
+  .footer-right a {
+    margin: 0 10px 0 0;
+  }
+}
