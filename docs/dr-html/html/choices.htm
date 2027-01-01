@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang='en-US'>
+<head>
+<meta charset='UTF-8'>
+<title>How to Change Colors</title>
+<link rel='STYLESHEET' type='text/css' href='style.css'>
+<style>
+h2{color:red;font-family:Arial;text-align:center;}
+body{font-family:Arial;}
+span.c01{color:#808080;}
+span.c02{color:#A05000;}
+span.c03{color:#D07000;}
+span.c04{color:#FF8000;}
+span.c05{color:#900000;}
+span.c06{color:#B00080;}
+span.c07{color:#D000D0;}
+span.c08{color:#FF00FF;}
+span.c09{color:#400080;}
+span.c10{color:#7000E0;}
+span.c11{color:#0000B0;}
+span.c12{color:#0000FF;}
+span.c13{color:#004080;}
+span.c14{color:#0070E0;}
+span.c15{color:#008080;}
+span.c16{color:#00C0C0;}
+span.c17{color:#008000;}
+span.c18{color:#00C000;}
+span.c19{color:#00A050;}
+span.c20{color:#00D060;}
+span.c21{color:#307000;}
+span.c22{color:#70B000;}
+span.c23{color:#808000;}
+span.c24{color:#C0C000;}
+span.mono{font-family:monospace;font-size:125%}
+@media screen and (max-width: 1000px){
+span.mono{font-family:monospace;font-size:100%}
+}
+span.highlight{background-color:#FFFF80;}
+</style>
+</head><body>
+<h2>How to Change Colors</h2>
+<a href="bible.htm">Main page</a><br /><br />
+If you're running this software on your own computer rather than online, you
+can change the colors of the links and the notes.<br /><br />
+<b>To change colors:</b><br /><br />
+1. From the choices below, pick a <a href='choices.htm'>color for the links</a> and a
+<span class='note'>color for the notes</span>. The lighter colors are more
+distracting, but easier to distinguish from the rest of the text. The darker
+colors are less distracting, but harder to distinguish from the rest of the
+text.<br /><br /><span class='mono'>
+<span class='c01'> 808080 </span>
+<span class='c02'> A05000 </span>
+<span class='c03'> D07000 </span>
+<span class='c04'> FF8000 </span>
+<span class='c05'> 900000 </span>
+<span class='c06'> B00080 </span>
+<span class='c08'> FF00FF </span>
+<span class='c09'> 400080 </span>
+<span class='c10'> 7000E0 </span>
+<span class='c11'> 0000B0 </span>
+<span class='c12'> 0000FF </span>
+<span class='c13'> 004080 </span>
+<span class='c14'> 0070E0 </span>
+<span class='c15'> 008080 </span>
+<span class='c16'> 00C0C0 </span>
+<span class='c17'> 008000 </span>
+<span class='c18'> 00C000 </span>
+<span class='c19'> 00A050 </span>
+<span class='c20'> 00D060 </span>
+<span class='c21'> 307000 </span>
+<span class='c22'> 70B000 </span>
+<span class='c23'> 808000 </span>
+<span class='c24'> C0C000 </span></span><br /><br />
+2. Using an ordinary text editor, not a word processor (e.g., Notepad rather
+than Word), edit the file <strong>style.css</strong>. The first two lines
+each contain the color for the links, and the fourth line contains the color
+for the notes. This is what the beginning of <strong>style.css</strong> looks like; in your
+text editor, change what is shown highlighted here:<br /><br />
+<span class='mono'>
+a:link{color:#<span class='highlight'>0000B0</span>;text-decoration:none;}<br />
+a:visited{color:#<span class='highlight'>0000B0</span>;text-decoration:none;}<br />
+body,p{font-family:Arial;}<br />
+span.note{color:#<span class='highlight'>008000</span>}<br />
+span.red{color:red;font-weight:bold;}<br />
+...
+<br /><br /></span>
+3. Refresh this page.<br /><br />
+<a href="bible.htm">Main page</a>
+</body></html>

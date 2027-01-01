@@ -1,0 +1,18 @@
+a:link{color:#0000B0;text-decoration:none;}
+a:visited{color:#0000B0;text-decoration:none;}
+body,p{font-family:Arial;}
+span.note{color:#008000}
+span.red{color:red;font-weight:bold;}
+span.white{color:white;font-weight:bold;}
+span.monosp{font-family:monospace;font-size:125%;}
+span.longlink{font-size:100%;}
+span.concord{font-size:100%;}
+h2{color:red;font-weight:bold;text-align:center;}
+h3{color:red;font-weight:bold;text-align:center;}
+h4{font-weight:normal;text-align:center;}
+h5{font-weight:normal;text-align:center;}
+@media screen and (max-width: 1000px){
+span.monosp{font-family:monospace;font-size:92%;font-weight:bold;}
+span.longlink{font-size:73%;}
+span.concord{font-size:250%;}
+}
